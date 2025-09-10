@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project provides an automated floor plan analysis tool using **PaddleOCR** and **YOLO**. It detects architectural elements, specifically doors and text labels such as 'STR', in floor plan images. The application leverages deep learning for robust text recognition and object detection, making it easier for architects, engineers, and planners to interpret architectural layouts.
+This project provides an automated floor plan analysis tool using **PaddleOCR** and **YOLO**. It detects architectural elements, specifically doors and text labels such as 'Dining', in floor plan images. The application leverages deep learning for robust text recognition and object detection, making it easier for architects, engineers, and planners to interpret architectural layouts.
 
 ![Streamlit App Demo](WebUI.gif)
 
@@ -28,4 +28,18 @@ This project provides an automated floor plan analysis tool using **PaddleOCR** 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/floor_plan_analyzer.git
+   git clone https://github.com/YOUR_USERNAME/floor_plan_detection.git
+
+2. Navigate to the project
+   ```bash
+   cd floor_plan_detection
+
+3. Install dependencies
+   ```bash
+   pip install -r requirements.txt
+   
+4. Run the app
+   ```bash
+   streamlit run app.py
+
+5. open the link shown in the terminal to access the app in your browser
