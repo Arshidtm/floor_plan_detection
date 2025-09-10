@@ -18,7 +18,7 @@ def main():
     uploaded_file = st.file_uploader("Upload a floor plan image", type=["png", "jpg", "jpeg"])
     text_label = st.selectbox("Select architectural text label", ARCH_TEXT_LABELS)
 
-    # Fixed confidence threshold
+    
     confidence = 0.0
 
     if uploaded_file:
